@@ -3,7 +3,7 @@
 	<cbc:ProfileID>reporting:1.0</cbc:ProfileID>
 	<cbc:ID>SME00010</cbc:ID>
 	<cbc:UUID>7c2efdaf-5721-4635-8dd1-433509df4a3b</cbc:UUID>
-	<cbc:IssueDate>2026-02-15</cbc:IssueDate>
+	<cbc:IssueDate>2026-12-09</cbc:IssueDate>
 	<cbc:IssueTime>17:41:08</cbc:IssueTime>
 	<cbc:InvoiceTypeCode name="0200000">388</cbc:InvoiceTypeCode>
 	<cbc:Note languageID="ar">ABC</cbc:Note>
@@ -30,17 +30,17 @@
 				<cbc:ID schemeID="CRN">1010314618</cbc:ID>
 			</cac:PartyIdentification>
 			<cac:PostalAddress>
-				<cbc:StreetName>Riyadh 1234 Street</cbc:StreetName>
+				<cbc:StreetName>Hussein Al-Jazin, Al-Fadhilah District, 2578. Jeddah 6537, JEDDAH</cbc:StreetName>
 				<cbc:BuildingNumber>2322</cbc:BuildingNumber>
 				<cbc:CitySubdivisionName>المربع | Al-Murabba</cbc:CitySubdivisionName>
-				<cbc:CityName>الرياض | Riyadh</cbc:CityName>
+				<cbc:CityName>جدة | JEDDAH</cbc:CityName>
 				<cbc:PostalZone>23333</cbc:PostalZone>
 				<cac:Country>
 					<cbc:IdentificationCode>SA</cbc:IdentificationCode>
 				</cac:Country>
 			</cac:PostalAddress>
 			<cac:PartyTaxScheme>
-				<cbc:CompanyID>312332881200003</cbc:CompanyID>
+				<cbc:CompanyID>311328487500003</cbc:CompanyID>
 				<cac:TaxScheme>
 					<cbc:ID>VAT</cbc:ID>
 				</cac:TaxScheme>
@@ -53,7 +53,7 @@
 	<cac:AccountingCustomerParty>
 		<cac:Party>
 			<cac:PostalAddress>
-				<cbc:StreetName>Riyadh 1234 Street</cbc:StreetName>
+				<cbc:StreetName>Hussein Al-Jazin, Al-Fadhilah District, 2578. Jeddah 6537, JEDDAH</cbc:StreetName>
 				<cbc:BuildingNumber>1111</cbc:BuildingNumber>
 				<cbc:CitySubdivisionName>المروج | Al-Murooj</cbc:CitySubdivisionName>
 				<cbc:CityName>الرياض | Riyadh</cbc:CityName>

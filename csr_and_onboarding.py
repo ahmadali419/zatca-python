@@ -12,7 +12,7 @@ def main():
 
     # Define Variable
     environment_type = 'Production'
-    OTP = '456057'  # For Simulation and Production Get OTP from fatooraPortal
+    OTP = '818251'  # For Simulation and Production Get OTP from fatooraPortal
 
     csr_config = {
     "csr.common.name": "SME",
@@ -71,33 +71,27 @@ def main():
     # print("\nBase64 Encoded CSR:")
     # print(csr_base64)
 
-    cert_info["csr"] = "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURSBSRVFVRVNULS0tLS0KTUlJQ09EQ0NBZDRDQVFBd09qRUxNQWtHQTFVRUJoTUNVMEV4RFRBTEJnTlZCQW9NQkVsR1VsTXhEVEFMQmdOVgpCQXNNQkVsR1VsTXhEVEFMQmdOVkJBTU1CRWxHVWxNd1ZqQVFCZ2NxaGtqT1BRSUJCZ1VyZ1FRQUNnTkNBQVRnCkVKSG5HSHpubjNsZ2dmSHZYNkdjeEJRYmlRNk93OHRkWXIxZ0N2L0RzbkdEL05NMmdzTHFXTHRmQTNtMy9sY3IKaTkrQ3N4Y2ttUlJGUmlRUUJUZDVvSUlCUXpDQ0FUOEdDU3FHU0liM0RRRUpEakdDQVRBd2dnRXNNQXNHQTFVZApEd1FFQXdJRjREQ0IrUVlEVlIwUkJJSHhNSUh1cElIck1JSG9NV293YUFZRFZRUUVER0V4TFRNeE1qTXpNamc0Ck1USXdNREF3TTN3eUxUTXRaR1k0WVdWak16TXRaak0xWkMwME9UTTBMV0l5Tm1RdE5EUTVNVGhoWkdVd01qYzAKZkRNdE5qTm1ZV0ppWldVdE5qVXdZaTAwTmpGbExXRTNOV1F0T1RBMU0yUXhOR0ZrTkRGaU1SOHdIUVlLQ1pJbQppWlB5TEdRQkFRd1BNekV5TXpNeU9EZ3hNakF3TURBek1RMHdDd1lEVlFRTURBUXhNVEF3TVRZd05BWURWUVFhCkRDMVhZV1JwSUVGc0xVMWhiSE5oYUNBMk5EWTJJRUZzTFU1aGMyVmxiU0JFYVhOMGNtbGpkQ0JTYVhsaFpHZ3gKRWpBUUJnTlZCQThNQ1VaMWNtNXBkSFZ5WlRBaEJna3JCZ0VFQVlJM0ZBSUVGQk1TV2tGVVEwRXRRMjlrWlMxVAphV2R1YVc1bk1Bb0dDQ3FHU000OUJBTUNBMGdBTUVVQ0lRQ29OL3VYM3RMY2Z4U1JFclFSajVvN0VvaGpRREcrCkdjZEV3WGZ1RkZQK253SWdhMW11ajdaS08xcmZUQ2I4MGQzd1Y1RE5uZ1FSZnhlV0V3cHlkZDFkS2VZPQotLS0tLUVORCBDRVJUSUZJQ0FURSBSRVFVRVNULS0tLS0="
+    cert_info["csr"] = "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURSBSRVFVRVNULS0tLS0KTUlJQ2hqQ0NBaTBDQVFBd2dZNHhDekFKQmdOVkJBWVRBbE5CTVNrd0p3WURWUVFLRENCT1lXcHRZWFFnUVd3dApSbUZrYVd4aElFTnZiblJ5WVdOMGFXNW5JRVZ6ZERFcE1DY0dBMVVFQ3d3Z1RtRnFiV0YwSUVGc0xVWmhaR2xzCllTQkRiMjUwY21GamRHbHVaeUJGYzNReEtUQW5CZ05WQkFNTUlFNWhhbTFoZENCQmJDMUdZV1JwYkdFZ1EyOXUKZEhKaFkzUnBibWNnUlhOME1GWXdFQVlIS29aSXpqMENBUVlGSzRFRUFBb0RRZ0FFQXEraTZhQ0JXeU9FUllpRgp4dDR1UnI3N1MvRHJIUnQrSUhJTGRJaWhOc1ZSdktZVEhRbmNGallJNGNMdGVLQ1IvWlh2TGVoaVhTdTlIMnJ3CmhQbjBPNkNDQVQwd2dnRTVCZ2txaGtpRzl3MEJDUTR4Z2dFcU1JSUJKakFMQmdOVkhROEVCQU1DQmVBd2dmTUcKQTFVZEVRU0I2ekNCNktTQjVUQ0I0akZPTUV3R0ExVUVCQXhGTVMwek1URXpNamcwT0RjMU1EQXdNRE44TWkwMwpNRFV3T1RRNU5qVTFmRE10WlRGbU1XUXdObU10WXpBNU1pMDBOVGs0TFRreVl6Y3RaRFpqTWpkaFpEZ3dPRGd6Ck1SOHdIUVlLQ1pJbWlaUHlMR1FCQVF3UE16RXhNekk0TkRnM05UQXdNREF6TVEwd0N3WURWUVFNREFReE1UQXcKTVVvd1NBWURWUVFhREVGSWRYTnpaV2x1SUVGc0xVcGhlbWx1TENCQmJDMUdZV1JvYVd4aGFDQkVhWE4wY21sagpkQ3dnTWpVM09DNGdTbVZrWkdGb0lEWTFNemNzSUVwRlJFUkJTREVVTUJJR0ExVUVEd3dMUTI5dWRISmhZM1JwCmJtY3dJUVlKS3dZQkJBR0NOeFFDQkJRVEVscEJWRU5CTFVOdlpHVXRVMmxuYm1sdVp6QUtCZ2dxaGtqT1BRUUQKQWdOSEFEQkVBaUErUUJndTNnMUcyN09rQjBQbWptZmlXdmcrRmlSYnVBR2Y2MVhWTGtsQlZBSWdWM0FZUW1FZAo3SjBIRTN5bzk3UTI3Z2h2VEliM2QwNDgzSUdsOHdpakRPWT0KLS0tLS1FTkQgQ0VSVElGSUNBVEUgUkVRVUVTVC0tLS0t"
     # cert_info["privateKey"] = "-----BEGIN EC PRIVATE KEY-----\nMHQCAQEEIFmZyN9xXpjL2GOlm9VPHrPeH01NRIqEnmxKK9LEAjZnoAcGBSuBBAAK\noUQDQgAEbm4JB2hLi0Xpa/nKmkztf2ifKU3xgTYIULMF/d3kGxBpVIpm4WnLg2sO\nuLpGbvAjE5kZfDIaXlfhlEnWavpCDw==\n-----END EC PRIVATE KEY-----"
-    cert_info["privatekey"]="MHQCAQEEIAHYdCovSbEN1hKFo8p6IuzlKGZf0to73Q3B+4O126MZoAcGBSuBBAAKoUQDQgAE4BCR5xh85595YIHx71+hnMQUG4kOjsPLXWK9YAr/w7Jxg/zTNoLC6li7XwN5t/5XK4vfgrMXJJkURUYkEAU3eQ=="
+    cert_info["privatekey"]="MHQCAQEEIKPlBsHHGyAKG3EneItQTrv8uAasVjL/ReElkRAVbQlLoAcGBSuBBAAKoUQDQgAEAq+i6aCBWyOERYiFxt4uRr77S/DrHRt+IHILdIihNsVRvKYTHQncFjYI4cLteKCR/ZXvLehiXSu9H2rwhPn0Ow=="
     
     api_helper.save_json_to_file("Certificates/certificateInfo.json", cert_info)
 
     # 2. Get Compliance CSID
     print("\n2. Get Compliance CSID\n")
-    # response = api_helper.compliance_csid(cert_info)
+    response = api_helper.compliance_csid(cert_info)
     request_type = "Compliance CSID"
     api_url = cert_info["complianceCsidUrl"]
 
-    # clean_response = api_helper.clean_up_json(response, request_type, api_url)
+    json_decoded_response = json.loads(response)
+    cert_info["ccsid_requestID"] = json_decoded_response["requestID"]
+    cert_info["ccsid_binarySecurityToken"] = json_decoded_response["binarySecurityToken"]
+    cert_info["ccsid_secret"] = json_decoded_response["secret"]
 
-    try:
-        # json_decoded_response = json.loads(response)
-        
-        cert_info["ccsid_requestID"] = "1771237329678"
-        cert_info["ccsid_binarySecurityToken"] = "TUlJQ1VEQ0NBZmFnQXdJQkFnSUdBWnhsK01zT01Bb0dDQ3FHU000OUJBTUNNQlV4RXpBUkJnTlZCQU1NQ21WSmJuWnZhV05wYm1jd0hoY05Nall3TWpFMk1UQXlNakEwV2hjTk16RXdNakUxTWpFd01EQXdXakE2TVFzd0NRWURWUVFHRXdKVFFURU5NQXNHQTFVRUNnd0VTVVpTVXpFTk1Bc0dBMVVFQ3d3RVNVWlNVekVOTUFzR0ExVUVBd3dFU1VaU1V6QldNQkFHQnlxR1NNNDlBZ0VHQlN1QkJBQUtBMElBQk9BUWtlY1lmT2VmZVdDQjhlOWZvWnpFRkJ1SkRvN0R5MTFpdldBSy84T3ljWVA4MHphQ3d1cFl1MThEZWJmK1Z5dUwzNEt6RnlTWkZFVkdKQkFGTjNtamdnRU9NSUlCQ2pBTUJnTlZIUk1CQWY4RUFqQUFNSUg1QmdOVkhSRUVnZkV3Z2U2a2dlc3dnZWd4YWpCb0JnTlZCQVFNWVRFdE16RXlNek15T0RneE1qQXdNREF6ZkRJdE15MWtaamhoWldNek15MW1NelZrTFRRNU16UXRZakkyWkMwME5Ea3hPR0ZrWlRBeU56UjhNeTAyTTJaaFltSmxaUzAyTlRCaUxUUTJNV1V0WVRjMVpDMDVNRFV6WkRFMFlXUTBNV0l4SHpBZEJnb0praWFKay9Jc1pBRUJEQTh6TVRJek16STRPREV5TURBd01ETXhEVEFMQmdOVkJBd01CREV4TURBeE5qQTBCZ05WQkJvTUxWZGhaR2tnUVd3dFRXRnNjMkZvSURZME5qWWdRV3d0VG1GelpXVnRJRVJwYzNSeWFXTjBJRkpwZVdGa2FERVNNQkFHQTFVRUR3d0pSblZ5Ym1sMGRYSmxNQW9HQ0NxR1NNNDlCQU1DQTBnQU1FVUNJUUNSalBiK1piK2pjOFYvRHp4WjB3RTJBaVdrMFVDUm01WklCWEIrMFlLakRBSWdJTWQ0TVJ0WDJBTERmK2hMeDBnRHY5NU5KN00rRzh6bTQyY3ExaUo2VUhVPQ=="
-        cert_info["ccsid_secret"] = "KhbbK3Ltt9tp/u8O/y3XZLQU6shRSlDIZKL/ueuiRyw="
+    api_helper.save_json_to_file("Certificates/certificateInfo.json", cert_info)
 
-        api_helper.save_json_to_file("Certificates/certificateInfo.json", cert_info)
-
-        print("\ncomplianceCSID Server Response: \n")
-        
-    except json.JSONDecodeError:
-        print("\ncomplianceCSID Server Response: \n")
+    clean_response = api_helper.clean_up_json(response, request_type, api_url)
+    print(f"\ncomplianceCSID Server Response: \n{clean_response}")
 
     # 3: Sending Sample Documents
     print("\n3: Sending Sample Documents\n")
